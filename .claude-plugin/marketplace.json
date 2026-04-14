@@ -1,4 +1,5 @@
 {
+  "name": "heidi-cx-voice",
   "owner": {
     "name": "Heidi Health",
     "url": "https://github.com/AL-at-Heidi"
@@ -9,6 +10,7 @@
       "display_name": "Heidi-Fied Support Experience",
       "version": "1.1.0",
       "description": "Heidi-Fied Claude Cowork plugin for customer support. Look up conversations, draft responses, escalate issues, research questions, and build your knowledge base -- all following Heidi's HEART framework, brand voice, and compliance guardrails.",
+      "source": "https://github.com/AL-at-Heidi/Heidi-Support-PlugIn",
       "repository": "https://github.com/AL-at-Heidi/Heidi-Support-PlugIn",
       "license": "Apache-2.0",
       "categories": [
