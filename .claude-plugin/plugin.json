@@ -1,0 +1,58 @@
+{
+  "name": "heidi-cx-voice",
+  "version": "1.1.0",
+  "description": "Heidi-fied Support Experience. Look up conversations, draft responses, escalate issues, research questions, and build your knowledge base -- all following Heidi's HEART framework, brand voice, and compliance guardrails. Directs agents to the right Notion SOP for every workflow.",
+  "author": {
+    "name": "Heidi Health"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "customer-support",
+    "healthcare",
+    "compliance",
+    "intercom",
+    "hubspot",
+    "heidi"
+  ],
+  "commands": [
+    "commands/conversation-lookup.md",
+    "commands/customer-lookup.md",
+    "commands/draft-response.md",
+    "commands/escalate.md",
+    "commands/kb-article.md",
+    "commands/research.md"
+  ],
+  "skills": [
+    "skills/heidi-voice",
+    "skills/compliance-check",
+    "skills/customer-research",
+    "skills/response-drafting",
+    "skills/escalation",
+    "skills/knowledge-management",
+    "skills/conversation-lookup",
+    "skills/customer-lookup"
+  ],
+  "agents": [
+    "agents/triage-agent.md",
+    "agents/research-agent.md",
+    "agents/compliance-reviewer.md"
+  ],
+  "hooks": "hooks/hooks.json",
+  "outputStyles": [
+    "output-styles/escalation-brief.md",
+    "output-styles/kb-article.md",
+    "output-styles/conversation-summary.md"
+  ],
+  "userConfig": {
+    "region": {
+      "description": "Your primary support region (AU, UK, US, EU, CA, ZA)",
+      "type": "string",
+      "default": "AU"
+    },
+    "escalation_channel": {
+      "description": "Default Slack channel for general escalations",
+      "type": "string",
+      "default": "#support-engineering"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "PreToolUse": [
+    {
+      "matcher": "mcp__intercom__reply_to_conversation",
+      "hooks": [
+        {
+          "type": "prompt",
+          "prompt": "Review this draft response for compliance violations before it is sent to the customer via Intercom. Check all non-negotiable rules: patient data, LLM disclosure, medical advice, training data, brand voice (including 'recording' language), data residency accuracy, and formal complaint handling. If the draft is being presented to the user in Claude (not sent directly to the customer), tidy up the response as well — clean formatting, clear structure, and ready-to-send quality — so the user can review and send it with minimal editing."
+        }
+      ]
+    },
+    {
+      "matcher": "mcp__slack__send_message",
+      "hooks": [
+        {
+          "type": "prompt",
+          "prompt": "Review this Slack message for compliance violations. If the message is going to a customer-facing channel or thread, check all non-negotiable rules. If it is an internal escalation message, check only for patient data exposure. If the draft is being presented to the user in Claude (not sent directly via Slack), tidy up the response as well — clean formatting, clear structure, and ready-to-send quality — so the user can review and send it with minimal editing."
+        }
+      ]
+    }
+  ],
+  "Stop": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "${CLAUDE_PLUGIN_ROOT}/scripts/quality-check.sh"
+        }
+      ]
+    }
+  ]
+}

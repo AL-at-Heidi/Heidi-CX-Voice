@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__intercom",
+      "mcp__hubspot",
+      "mcp__notion",
+      "mcp__linear",
+      "mcp__slack",
+      "mcp__granola"
+    ],
+    "deny": []
+  },
+  "env": {
+    "HEIDI_DEFAULT_REGION": "AU",
+    "HEIDI_ESCALATION_CHANNEL": "#support-engineering",
+    "HEIDI_COMPLIANCE_CHANNEL": "#help-compliance",
+    "HEIDI_INTEGRATIONS_CHANNEL": "#help-integrations"
+  }
+}
